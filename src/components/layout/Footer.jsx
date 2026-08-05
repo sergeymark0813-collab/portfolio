@@ -22,7 +22,7 @@ export default function Footer() {
               <span
                 className="grid h-9 w-9 place-items-center rounded-xl
                            bg-[linear-gradient(135deg,#3B82F6,#8B5CF6)] text-sm font-bold text-white
-                           transition-transform duration-500 group-hover:rotate-[-8deg]"
+                           transition-transform duration-300 group-hover:rotate-[-8deg]"
               >
                 {site.initials}
               </span>

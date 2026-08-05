@@ -14,14 +14,14 @@ export default function GlassCard({
   return (
     <motion.div
       whileHover={hover ? { y: -8 } : undefined}
-      transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+      transition={{ type: 'spring', stiffness: 400, damping: 26 }}
       className={[
         'ring-gradient group relative overflow-hidden rounded-3xl',
         // No backdrop-filter here on purpose: a large frosted card forces the
         // compositor to re-blur the page background on every scroll frame.
         'border border-white/[0.07] bg-surface/75',
         'shadow-[0_20px_60px_-30px_rgba(0,0,0,0.9)]',
-        'transition-shadow duration-500',
+        'transition-shadow duration-300',
         hover ? 'hover:shadow-[0_40px_80px_-32px_rgba(59,130,246,0.35)]' : '',
         padded ? 'p-7 md:p-8' : '',
         className,

@@ -56,7 +56,7 @@ export default function TextReveal({
                 show: {
                   y: '0%',
                   opacity: 1,
-                  transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1] },
+                  transition: { duration: 0.55, ease: [0.16, 1, 0.3, 1] },
                 },
               }}
             >

@@ -43,7 +43,7 @@ export default function LazyImage({
         onLoad={() => setLoaded(true)}
         initial={false}
         animate={{ opacity: loaded ? 1 : 0, scale: loaded ? 1 : 1.04 }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
         className={`h-full w-full object-cover ${imgClassName}`}
         {...rest}
       />

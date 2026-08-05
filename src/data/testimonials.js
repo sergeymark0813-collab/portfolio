@@ -7,7 +7,7 @@ export const testimonials = [
     avatar: '/avatars/elena.svg',
     rating: 5,
     quote:
-      'The rebuild landed two weeks early and our dashboard finally feels instant. Sergey caught UX problems our designs missed and fixed them before anyone else noticed.',
+      'The rebuild landed two weeks early and our dashboard finally feels instant. UX problems our designs missed were caught and fixed before anyone else noticed.',
   },
   {
     id: 't2',

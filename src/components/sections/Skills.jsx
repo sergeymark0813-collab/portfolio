@@ -51,7 +51,7 @@ function SkillCard({ skill }) {
       ref={ref}
       variants={staggerItem}
       whileHover={{ y: -8 }}
-      transition={{ type: 'spring', stiffness: 280, damping: 22 }}
+      transition={{ type: 'spring', stiffness: 400, damping: 26 }}
       className="ring-gradient group relative overflow-hidden rounded-3xl border border-white/[0.07]
                  bg-surface/75 p-6 transition-shadow duration-500
                  hover:shadow-[0_36px_70px_-34px_rgba(59,130,246,0.5)]"

@@ -238,7 +238,7 @@
       linear-gradient(#000 0 0);
     mask-composite: exclude;
     opacity: 0;
-    transition: opacity 0.45s var(--ease-premium);
+    transition: opacity 0.28s var(--ease-premium);
     pointer-events: none;
   }
   .ring-gradient:hover::before,

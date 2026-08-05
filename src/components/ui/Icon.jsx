@@ -8,7 +8,6 @@ import {
   SiReact,
   SiRedux,
   SiTailwindcss,
-  SiTelegram,
   SiTypescript,
 } from 'react-icons/si';
 import {
@@ -22,7 +21,6 @@ import {
   FiExternalLink,
   FiGithub,
   FiLayers,
-  FiLinkedin,
   FiMail,
   FiMapPin,
   FiMenu,
@@ -56,8 +54,6 @@ const registry = {
 
   // social
   github: FiGithub,
-  linkedin: FiLinkedin,
-  telegram: SiTelegram,
   mail: FiMail,
 
   // ui

@@ -70,7 +70,7 @@ function TimelineItem({ item, index }) {
         initial={{ scale: 0, opacity: 0 }}
         whileInView={{ scale: 1, opacity: 1 }}
         viewport={{ once: true, margin: '-100px' }}
-        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
         className="absolute top-8 left-[11px] z-10 grid h-[18px] w-[18px] place-items-center
                    rounded-full border border-white/20 bg-ink md:left-1/2 md:-translate-x-1/2"
       >
@@ -87,7 +87,7 @@ function TimelineItem({ item, index }) {
         initial={{ opacity: 0, y: 32 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-90px' }}
-        transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className={`pl-12 md:pl-0 md:py-8 ${
           isLeft ? 'md:col-start-1 md:text-right' : 'md:col-start-2'
         }`}

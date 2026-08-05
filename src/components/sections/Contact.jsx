@@ -74,7 +74,7 @@ export default function Contact() {
 
         <div className="mt-20 grid gap-8 lg:mt-24 lg:grid-cols-[0.85fr_1.15fr]">
           {/* ---------------- Details ---------------- */}
-          <Reveal direction="right" className="flex flex-col gap-6">
+          <Reveal direction="right" className="flex min-w-0 flex-col gap-6">
             <GlassCard hover={false} className="p-8">
               <h3 className="text-xl font-semibold tracking-[-0.02em] text-white">
                 Let’s talk
@@ -99,7 +99,7 @@ export default function Contact() {
                       <span
                         className="grid h-10 w-10 shrink-0 place-items-center rounded-xl
                                    bg-gradient-to-br from-accent/20 to-accent-2/20 text-white
-                                   ring-1 ring-white/10 transition-transform duration-500
+                                   ring-1 ring-white/10 transition-transform duration-300
                                    group-hover:scale-110"
                       >
                         <Icon name={item.icon} className="h-[1.05rem] w-[1.05rem]" />

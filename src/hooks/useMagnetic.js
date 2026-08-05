@@ -16,7 +16,7 @@ export function useMagnetic({ strength = 0.35, radius = 0 } = {}) {
   const x = useMotionValue(0);
   const y = useMotionValue(0);
 
-  const spring = { stiffness: 220, damping: 18, mass: 0.6 };
+  const spring = { stiffness: 320, damping: 20, mass: 0.5 };
   const springX = useSpring(x, spring);
   const springY = useSpring(y, spring);
 

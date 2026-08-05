@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sergeymark.dev/sitemap.xml
+Sitemap: https://portfolio-project.vercel.app/sitemap.xml

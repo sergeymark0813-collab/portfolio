@@ -19,8 +19,8 @@ export default function Reveal({
   children,
   direction = 'up',
   delay = 0,
-  distance = 28,
-  duration = 0.8,
+  distance = 24,
+  duration = 0.5,
   once = true,
   as = 'div',
   className = '',
@@ -72,7 +72,7 @@ export function Stagger({
   children,
   className = '',
   delay = 0,
-  gap = 0.08,
+  gap = 0.05,
   once = true,
   ...rest
 }) {
@@ -101,10 +101,10 @@ export function Stagger({
 }
 
 export const staggerItem = {
-  hidden: { opacity: 0, y: 26 },
+  hidden: { opacity: 0, y: 22 },
   show: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.75, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.45, ease: [0.16, 1, 0.3, 1] },
   },
 };

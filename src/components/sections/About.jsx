@@ -95,7 +95,7 @@ export default function About() {
                     <span
                       className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl
                                  bg-gradient-to-br from-accent/20 to-accent-2/20 text-accent
-                                 ring-1 ring-white/10 transition-transform duration-500
+                                 ring-1 ring-white/10 transition-transform duration-300
                                  group-hover:scale-110 group-hover:rotate-[-6deg]"
                     >
                       <Icon name={item.icon} className="h-5 w-5" />

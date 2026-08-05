@@ -33,17 +33,17 @@ export default function Testimonials() {
               key={item.id}
               variants={staggerItem}
               whileHover={{ y: -8 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 26 }}
               className="ring-gradient group relative flex h-full flex-col overflow-hidden
                          rounded-[1.75rem] border border-white/[0.07] bg-surface/75 p-8
-                         transition-shadow duration-500 md:p-9
+                         transition-shadow duration-300 md:p-9
                          hover:shadow-[0_40px_80px_-40px_rgba(139,92,246,0.55)]"
             >
               {/* quote mark */}
               <span
                 aria-hidden="true"
                 className="pointer-events-none absolute top-4 right-7 font-serif text-[6rem] leading-none
-                           text-white/[0.05] transition-colors duration-500 group-hover:text-white/[0.09]"
+                           text-white/[0.05] transition-colors duration-300 group-hover:text-white/[0.09]"
               >
                 &rdquo;
               </span>

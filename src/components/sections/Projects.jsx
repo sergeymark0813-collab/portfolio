@@ -86,8 +86,8 @@ function ProjectCard({ project, index }) {
       exit={{ opacity: 0, y: -16, scale: 0.97 }}
       viewport={{ once: true, margin: '-80px' }}
       transition={{
-        duration: 0.8,
-        delay: (index % 2) * 0.08,
+        duration: 0.5,
+        delay: (index % 2) * 0.05,
         ease: [0.16, 1, 0.3, 1],
       }}
       className={project.featured ? 'md:col-span-2' : ''}
@@ -97,7 +97,7 @@ function ProjectCard({ project, index }) {
         scale={1.015}
         className="group ring-gradient h-full overflow-hidden rounded-[1.75rem] border border-white/[0.07]
                    bg-surface/80 shadow-[0_28px_70px_-40px_rgba(0,0,0,0.95)]
-                   transition-shadow duration-500 hover:shadow-[0_50px_90px_-40px_rgba(99,102,241,0.5)]"
+                   transition-shadow duration-300 hover:shadow-[0_50px_90px_-40px_rgba(99,102,241,0.5)]"
       >
         <div
           className={
@@ -114,7 +114,7 @@ function ProjectCard({ project, index }) {
               width={project.width}
               height={project.height}
               className="h-full w-full"
-              imgClassName="transition-transform duration-[1.1s] ease-[cubic-bezier(0.16,1,0.3,1)]
+              imgClassName="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]
                             group-hover:scale-[1.06]"
               sizes="(max-width: 768px) 100vw, 50vw"
             />
@@ -139,7 +139,7 @@ function ProjectCard({ project, index }) {
           {/* ---------- Body ---------- */}
           <div className="flex flex-1 flex-col p-7 md:p-8">
             <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white">
-              <span className="bg-[linear-gradient(90deg,#3B82F6,#8B5CF6)] bg-[length:0%_2px] bg-left-bottom bg-no-repeat pb-1 transition-[background-size] duration-500 group-hover:bg-[length:100%_2px]">
+              <span className="bg-[linear-gradient(90deg,#3B82F6,#8B5CF6)] bg-[length:0%_2px] bg-left-bottom bg-no-repeat pb-1 transition-[background-size] duration-300 group-hover:bg-[length:100%_2px]">
                 {project.title}
               </span>
             </h3>

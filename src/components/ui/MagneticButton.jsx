@@ -73,7 +73,7 @@ export default function MagneticButton({
         <span
           className="absolute inset-y-0 -left-full w-1/2 skew-x-[-20deg]
                      bg-[linear-gradient(90deg,transparent,rgba(255,255,255,0.28),transparent)]
-                     transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]
+                     transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]
                      group-hover:translate-x-[320%]"
         />
       </span>

@@ -4,17 +4,16 @@
  */
 
 export const site = {
-  name: 'Sergey Mark',
-  firstName: 'Sergey',
-  initials: 'SM',
+  name: 'Portfolio Project',
+  firstName: 'Portfolio',
+  initials: 'PP',
   role: 'Frontend React Developer',
   tagline: 'I build interfaces that feel as good as they look.',
   summary:
     'I design and build fast, accessible, pixel-perfect web interfaces with React. From design handoff to production deploy, I care about the details most people only feel — motion timing, layout rhythm, and load speed.',
   location: 'Remote · Worldwide',
   availability: 'Available for freelance work',
-  // TODO: replace with the real address when it's ready
-  email: 'portfolio@example.com',
+  email: 'hakobyansergey114@gmail.com',
   resumeUrl: '/resume.pdf',
 };
 
@@ -25,20 +24,6 @@ export const socials = [
     handle: '@sergeymark0813-collab',
     href: 'https://github.com/sergeymark0813-collab',
     icon: 'github',
-  },
-  {
-    id: 'linkedin',
-    label: 'LinkedIn',
-    handle: '/in/sergeymark',
-    href: 'https://linkedin.com/in/sergeymark',
-    icon: 'linkedin',
-  },
-  {
-    id: 'telegram',
-    label: 'Telegram',
-    handle: '@sergeymark',
-    href: 'https://t.me/sergeymark',
-    icon: 'telegram',
   },
   {
     id: 'email',

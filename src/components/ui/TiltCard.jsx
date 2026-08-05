@@ -37,7 +37,7 @@ export default function TiltCard({
   const gx = useMotionValue(-GLARE);
   const gy = useMotionValue(-GLARE);
 
-  const spring = { stiffness: 180, damping: 20, mass: 0.5 };
+  const spring = { stiffness: 280, damping: 24, mass: 0.4 };
   const sx = useSpring(px, spring);
   const sy = useSpring(py, spring);
   const sgx = useSpring(gx, spring);
@@ -88,7 +88,7 @@ export default function TiltCard({
       onPointerLeave={reset}
       style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}
       whileHover={{ scale }}
-      transition={{ type: 'spring', stiffness: 240, damping: 24 }}
+      transition={{ type: 'spring', stiffness: 360, damping: 26 }}
       className={`relative [perspective:1200px] ${className}`}
       {...rest}
     >
@@ -98,7 +98,7 @@ export default function TiltCard({
         <span
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 overflow-hidden rounded-[inherit]
-                     opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                     opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         >
           <motion.span
             style={{

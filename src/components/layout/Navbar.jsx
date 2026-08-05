@@ -35,14 +35,14 @@ export default function Navbar() {
       <motion.header
         initial={{ y: -80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.9, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.6, delay: 0.05, ease: [0.16, 1, 0.3, 1] }}
         className="fixed inset-x-0 top-0 z-50 pt-3 md:pt-5"
       >
         <nav
           aria-label="Main"
           className={[
             'container-page flex h-16 items-center justify-between rounded-2xl',
-            'transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]',
+            'transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]',
             scrolled
               ? 'glass-strong !max-w-[1180px] shadow-[0_20px_60px_-30px_rgba(0,0,0,0.95)]'
               : 'border border-transparent bg-transparent',
@@ -58,7 +58,7 @@ export default function Navbar() {
               className="relative grid h-9 w-9 place-items-center rounded-xl
                          bg-[linear-gradient(135deg,#3B82F6,#8B5CF6)]
                          text-sm font-bold text-white shadow-[0_8px_24px_-8px_rgba(99,102,241,0.9)]
-                         transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110"
+                         transition-transform duration-300 group-hover:rotate-[-8deg] group-hover:scale-110"
             >
               {site.initials}
             </span>

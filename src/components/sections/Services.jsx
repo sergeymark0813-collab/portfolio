@@ -32,17 +32,17 @@ export default function Services() {
               key={service.id}
               variants={staggerItem}
               whileHover={{ y: -10 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 26 }}
               className="ring-gradient group relative overflow-hidden rounded-[1.75rem]
                          border border-white/[0.07] bg-surface/75 p-8
-                         transition-shadow duration-500 md:p-10
+                         transition-shadow duration-300 md:p-10
                          hover:shadow-[0_44px_90px_-42px_rgba(99,102,241,0.55)]"
             >
               {/* index watermark */}
               <span
                 aria-hidden="true"
                 className="pointer-events-none absolute -top-6 right-4 text-[7rem] leading-none
-                           font-bold text-white/[0.025] transition-all duration-700
+                           font-bold text-white/[0.025] transition-all duration-400
                            group-hover:text-white/[0.05]"
               >
                 {String(i + 1).padStart(2, '0')}
@@ -52,13 +52,13 @@ export default function Services() {
               <span
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_90%_at_0%_0%,rgba(59,130,246,0.14),transparent_65%)]
-                           opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                           opacity-0 transition-opacity duration-300 group-hover:opacity-100"
               />
 
               <span
                 className="relative grid h-14 w-14 place-items-center rounded-2xl
                            bg-gradient-to-br from-accent/25 to-accent-2/25 text-white ring-1 ring-white/10
-                           transition-transform duration-500 group-hover:scale-110 group-hover:rotate-[-8deg]"
+                           transition-transform duration-300 group-hover:scale-110 group-hover:rotate-[-8deg]"
               >
                 <Icon name={service.icon} className="h-6 w-6" />
               </span>

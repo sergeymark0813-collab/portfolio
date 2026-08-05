@@ -19,7 +19,7 @@ export default function CursorGlow() {
   const x = useMotionValue(-SIZE);
   const y = useMotionValue(-SIZE);
 
-  const spring = { stiffness: 80, damping: 22, mass: 0.7 };
+  const spring = { stiffness: 140, damping: 24, mass: 0.5 };
   const sx = useSpring(x, spring);
   const sy = useSpring(y, spring);
 

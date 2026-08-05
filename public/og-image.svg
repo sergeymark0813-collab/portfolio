@@ -22,7 +22,7 @@
   <circle cx="1030" cy="530" r="340" fill="url(#b2)"/>
   <rect x="80" y="80" width="72" height="72" rx="20" fill="url(#t)"/>
   <text x="116" y="129" text-anchor="middle" font-family="Inter,sans-serif" font-size="32" font-weight="800" fill="#09090B">SM</text>
-  <text x="80" y="330" font-family="Inter,sans-serif" font-size="84" font-weight="800" fill="#ffffff">Sergey Mark</text>
+  <text x="80" y="330" font-family="Inter,sans-serif" font-size="84" font-weight="800" fill="#ffffff">Portfolio Project</text>
   <text x="80" y="410" font-family="Inter,sans-serif" font-size="46" font-weight="600" fill="url(#t)">Frontend React Developer</text>
   <text x="80" y="480" font-family="Inter,sans-serif" font-size="27" fill="#A1A1AA">React · TypeScript · Redux · Tailwind CSS · Framer Motion</text>
 </svg>

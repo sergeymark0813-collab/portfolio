@@ -11,7 +11,7 @@ const fadeUp = {
   show: (i = 0) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.9, delay: 0.15 + i * 0.1, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.55, delay: 0.06 + i * 0.06, ease: [0.16, 1, 0.3, 1] },
   }),
 };
 
@@ -66,7 +66,7 @@ export default function Hero() {
             animate="show"
             className="mt-8 text-base font-medium tracking-[0.2em] text-muted uppercase"
           >
-            Hello, I&rsquo;m
+            Welcome to
           </motion.p>
 
           <motion.h1
@@ -161,7 +161,7 @@ export default function Hero() {
           style={{ y: yArt }}
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           className="relative mx-auto w-full max-w-[26rem] lg:max-w-none"
         >
           <ProfileOrb />
@@ -173,7 +173,7 @@ export default function Hero() {
         href="#about"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.6, duration: 0.8 }}
+        transition={{ delay: 0.9, duration: 0.5 }}
         className="absolute bottom-8 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-3
                    text-xs tracking-[0.25em] text-muted uppercase transition-colors hover:text-white md:flex"
       >
