@@ -30,11 +30,16 @@ export default function Projects() {
           eyebrow="Selected work"
           title="Projects I’m proud"
           highlight="to put my name on"
-          description="A slice of recent work — dashboards, storefronts and design systems built to ship."
+          description="Open the code, open the live site — everything here is something you can inspect for yourself."
         />
 
-        {/* Filters */}
-        <Reveal delay={0.1} className="mt-12 flex flex-wrap justify-center gap-2.5">
+        {/* Filters — only worth showing once there is something to filter */}
+        <Reveal
+          delay={0.1}
+          className={`mt-12 flex-wrap justify-center gap-2.5 ${
+            projectFilters.length > 2 ? 'flex' : 'hidden'
+          }`}
+        >
           {projectFilters.map((item) => {
             const active = filter === item;
             return (

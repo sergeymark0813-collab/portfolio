@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Personal portfolio interface preview">
+  <defs>
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#14121F"/>
+    </linearGradient>
+    <linearGradient id="pf-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="pf-title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="pf-glow-a" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pf-glow-b" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#pf-bg)"/>
+  <circle cx="300" cy="180" r="420" fill="url(#pf-glow-a)"/>
+  <circle cx="1340" cy="820" r="440" fill="url(#pf-glow-b)"/>
+
+  <!-- browser frame -->
+  <rect x="70" y="70" width="1460" height="860" rx="26" fill="#111114" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="70" y="70" width="1460" height="64" rx="26" fill="rgba(255,255,255,0.04)"/>
+  <rect x="70" y="120" width="1460" height="14" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="112" cy="102" r="7" fill="#F87171"/>
+  <circle cx="138" cy="102" r="7" fill="#FBBF24"/>
+  <circle cx="164" cy="102" r="7" fill="#34D399"/>
+  <rect x="200" y="90" width="340" height="24" rx="12" fill="rgba(255,255,255,0.06)"/>
+  <text x="216" y="107" font-family="Inter,sans-serif" font-size="15" fill="rgba(255,255,255,0.45)">portfolio.vercel.app</text>
+
+  <!-- site navbar -->
+  <rect x="150" y="176" width="1300" height="60" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="176" y="192" width="28" height="28" rx="9" fill="url(#pf-accent)"/>
+  <rect x="216" y="200" width="88" height="12" rx="6" fill="rgba(255,255,255,0.22)"/>
+  <rect x="700" y="201" width="52" height="10" rx="5" fill="rgba(255,255,255,0.13)"/>
+  <rect x="776" y="201" width="52" height="10" rx="5" fill="rgba(255,255,255,0.13)"/>
+  <rect x="852" y="201" width="52" height="10" rx="5" fill="rgba(255,255,255,0.13)"/>
+  <rect x="928" y="201" width="52" height="10" rx="5" fill="rgba(255,255,255,0.13)"/>
+  <rect x="1300" y="190" width="126" height="34" rx="17" fill="url(#pf-accent)"/>
+
+  <!-- availability pill -->
+  <rect x="150" y="292" width="248" height="40" rx="20" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="176" cy="312" r="6" fill="#34D399"/>
+  <rect x="196" y="306" width="176" height="12" rx="6" fill="rgba(255,255,255,0.2)"/>
+
+  <!-- hero heading -->
+  <rect x="150" y="372" width="150" height="14" rx="7" fill="rgba(255,255,255,0.28)"/>
+  <rect x="150" y="414" width="620" height="52" rx="14" fill="url(#pf-title)"/>
+  <rect x="150" y="484" width="430" height="52" rx="14" fill="url(#pf-title)" opacity="0.72"/>
+  <rect x="150" y="566" width="360" height="20" rx="10" fill="rgba(139,92,246,0.75)"/>
+
+  <!-- paragraph -->
+  <rect x="150" y="620" width="600" height="11" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <rect x="150" y="646" width="560" height="11" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <rect x="150" y="672" width="480" height="11" rx="6" fill="rgba(255,255,255,0.1)"/>
+
+  <!-- CTA buttons -->
+  <rect x="150" y="722" width="176" height="52" rx="26" fill="url(#pf-accent)"/>
+  <rect x="344" y="722" width="186" height="52" rx="26" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+
+  <!-- social dots -->
+  <circle cx="176" cy="836" r="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="236" cy="836" r="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- profile orb -->
+  <circle cx="1150" cy="580" r="228" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+  <circle cx="1150" cy="580" r="172" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+  <circle cx="1150" cy="580" r="228" fill="none" stroke="url(#pf-accent)" stroke-width="3" stroke-dasharray="200 1230" transform="rotate(-40 1150 580)"/>
+  <circle cx="1150" cy="580" r="126" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="1150" cy="548" r="42" fill="url(#pf-accent)" opacity="0.85"/>
+  <path d="M1082 664c0-38 30-64 68-64s68 26 68 64z" fill="url(#pf-accent)" opacity="0.65"/>
+  <circle cx="1150" cy="352" r="26" fill="#111114" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="1378" cy="580" r="26" fill="#111114" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="1150" cy="808" r="26" fill="#111114" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="922" cy="580" r="26" fill="#111114" stroke="rgba(255,255,255,0.14)"/>
+</svg>

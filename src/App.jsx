@@ -15,7 +15,6 @@ const Projects = lazy(() => import('./components/sections/Projects'));
 const Stats = lazy(() => import('./components/sections/Stats'));
 const Experience = lazy(() => import('./components/sections/Experience'));
 const Services = lazy(() => import('./components/sections/Services'));
-const Testimonials = lazy(() => import('./components/sections/Testimonials'));
 const Contact = lazy(() => import('./components/sections/Contact'));
 const Footer = lazy(() => import('./components/layout/Footer'));
 
@@ -51,7 +50,6 @@ export default function App() {
           <Stats />
           <Experience />
           <Services />
-          <Testimonials />
           <Contact />
         </Suspense>
       </main>
